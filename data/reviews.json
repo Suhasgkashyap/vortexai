@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "name": "Eleanor Vance",
+    "role": "Head of Operations or FinCharge",
+    "company": "FinCharge SaaS",
+    "avatar": "https://picsum.photos/seed/eleanor/100/100",
+    "content": "Configuring our payments workflow stack through Vortex AI felt like sci-fi. Our customer onboarding duration collapsed from half a business day to exactly 12 seconds. Absolute game changer.",
+    "rating": 5,
+    "growth": "+ 340% Onboarding Speed"
+  },
+  {
+    "id": "2",
+    "name": "Marcus Brody",
+    "role": "VP Technical Engineering",
+    "company": "OmniCRM Enterprise",
+    "avatar": "https://picsum.photos/seed/marcus/100/100",
+    "content": "The async loop runtime is astonishing. Running 15,000 recursive Gemini-powered event extractions normally crashes our Node servers, but Vortex handled it seamlessly with only 4ms latent drag.",
+    "rating": 5,
+    "growth": "Saved $8k/mo Server Overheads"
+  },
+  {
+    "id": "3",
+    "name": "Aria Sterling",
+    "role": "Automation Lead, DevPulse",
+    "company": "DevPulse Inc.",
+    "avatar": "https://picsum.photos/seed/aria/100/100",
+    "content": "As a lean developer team, automated triggers save us countless late nights. Vortex sandbox UI allows product managers to safely update prompt models without pushing Git commits.",
+    "rating": 5,
+    "growth": "38h/Week Recovered Dev Time"
+  }
+]

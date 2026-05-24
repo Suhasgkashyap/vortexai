@@ -1,0 +1,6 @@
+{
+  "name": "Vortex AI Landing Page",
+  "description": "A high-converting, stunning startup landing page for Vortex AI featuring premium glassmorphism UI, GSAP-infused animated backdrops, a live interactive workflow playground, an ROI calculator, and beautiful metric charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
